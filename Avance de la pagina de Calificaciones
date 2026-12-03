@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boleta</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <h1>CALIFICACIONES</h1>
+      <table class="highlight">
+        <thead>
+          <tr>
+              <th>Maestro</th>
+              <th>ASIGNATURAS CURRICULARES</th>
+               <th>Parcial 1</th>
+              <th>Parcial 2</th>
+              <th>Parcial 3</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Ruth García Macedo </td>
+            <td>Ciencias Naturales, Experimentales y Tecnología III. Nuestro hogar. El sistema terrestre</td>
+            <td>9.8</td>
+             <td>8.9</td>
+            <td>10</td>
+          </tr>
+          <tr>
+           <td>Maciel Corona Hidalgo</td>
+            <td>Inglés III. What we were, we share</td>
+            <td>9.8</td>
+             <td>8.9</td>
+            <td>10</td>
+          </tr>
+          <tr>
+           <td>María Esther Mendoza Irra </td>
+            <td>Lengua y Comunicación III. Describir culturas, apropiarse de las palabras</td>
+            <td>9.8</td>
+             <td>8.9</td>
+            <td>10</td>
+          </tr>
+<tr>
+            <td>Lizbeth Lopez Torres</td>
+            <td>Acompañamiento Socioemocional</td>
+            <td>Manual</td>
+             <td>Manual</td>
+            <td>Manual</td>
+          </tr>
+          <tr>
+           <td>Juan Carlos Vera Sotelo</td>
+            <td> Pensamiento Filosófico y Humanidades II. Las reflexiones filosóficas sobre el Conocer</td>
+            <td>9.8</td>
+             <td>8.9</td>
+            <td>10</td>
+          </tr>
+          <tr>
+           <td>Gabriel Pérez Ortega</td>
+            <td>Pensamiento Matemático III. Pensamiento algebraico e introducción a geometría plana</td>
+            <td>9.8</td>
+             <td>8.9</td>
+            <td>10</td>
+          </tr>
+        </tbody>
+      </table>
+            <h2>Carrera que cursas</h2>
+         <table class="highlight">
+        <thead>
+          <tr>
+              <th>Maestra</th>
+              <th>SUBMODULOS</th>
+               <th>Parcial 1</th>
+              <th>Parcial 2</th>
+              <th>Parcial 3</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>María Esther Guzmán González</td>
+            <td>Aplica metodologías ágiles para el desarrollo de software</td>
+            <td>9.8</td>
+             <td>8.9</td>
+            <td>10</td>
+          </tr>
+          <tr>
+           <td>María Esther Guzmán González</td>
+            <td>Emplea frameworks para el desarrollo de software</td>
+            <td>9.8</td>
+             <td>8.9</td>
+            <td>10</td>
+          </tr>
+          
+        </tbody>
+      </table>
+      <a href="prueba1.html" class="waves-effect waves-light btn color blue lighten-1"><i
+        class="material-icons right">keyboard_return</i>Regresa al menu</a>
+</body>
+</html>
