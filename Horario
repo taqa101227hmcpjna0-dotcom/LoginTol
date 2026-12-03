@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horario</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <h1>Horario</h1>
+      <table class="highlight">
+        <thead>
+          <tr>
+              <th>HORA</th>
+              <th>LUNES</th>
+               <th>MARTES </th>
+              <th>MIERCOLES </th>
+              <th>JUEVES </th>
+              <th>VIERNES </th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>7:00 a 7:50</td>
+            <td>Emplea frameworks para el desarrollo de software</td>
+            <td>Aplica metodologías ágiles para el desarrollo de software</td>
+             <td>Aplica metodologías ágiles para el desarrollo de software</td>
+            <td>Emplea frameworks para el desarrollo de software</td>
+            <td>Aplica metodologías ágiles para el desarrollo de software</td>
+          </tr>
+          <tr>
+            <td>7:50 a 8:40</td>
+            <td>Emplea frameworks para el desarrollo de software</td>
+            <td>Emplea frameworks para el desarrollo de software</td>
+             <td> Aplica metodologías ágiles para el desarrollo de software</td>
+            <td>Emplea frameworks para el desarrollo de software</td>
+            <td>Aplica metodologías ágiles para el desarrollo de software</td>
+          </tr>
+          <tr>
+            <td>8:40 a 9:30</td>
+            <td>Ciencias Naturales, Experimentales y Tecnología III. Nuestro hogar. El sistema terrestre</td>
+            <td>Emplea frameworks para el desarrollo de software</td>
+             <td>Ciencias Naturales, Experimentales y Tecnología III. Nuestro hogar. El sistema terrestre</td>
+            <td>Emplea frameworks para el desarrollo de software</td>
+            <td>Aplica metodologías ágiles para el desarrollo de software</td>
+          </tr>
+          <tr>
+            <td>9:30 a 10:20</td>
+            <td>Ciencias Naturales, Experimentales y Tecnología III. Nuestro hogar. El sistema terrestre</td>
+            <td>Emplea frameworks para el desarrollo de software</td>
+             <td>Ciencias Naturales, Experimentales y Tecnología III. Nuestro hogar. El sistema terrestre</td>
+            <td>Emplea frameworks para el desarrollo de software</td>
+            <td>Aplica metodologías ágiles para el desarrollo de software</td>
+          </tr>
+          <tr>
+            <td>10:20 a 10:40</td>
+            <td>Recreo</td>
+            <td>Recreo</td>
+             <td>Recreo</td>
+            <td>Recreo</td>
+            <td>Recreo</td>
+          </tr>
+          <tr>
+            <td>10:40 a 11:30</td>
+            <td>Pensamiento Filosófico y Humanidades II. Las reflexiones filosóficas sobre el Conocer</td>
+            <td>Inglés III. What we were, we share</td>
+             <td>Pensamiento Filosófico y Humanidades II. Las reflexiones filosóficas sobre el Conocer</td>
+            <td>Aplica metodologías ágiles para el desarrollo de software</td>
+            <td>Lengua y Comunicación III. Describir culturas, apropiarse de las palabras</td>
+          </tr>
+          <tr>
+            <td>11:30 a 12:20</td>
+            <td>Pensamiento Filosófico y Humanidades II. Las reflexiones filosóficas sobre el Conocer</td>
+            <td>Inglés III. What we were, we share</td>
+             <td>Pensamiento Filosófico y Humanidades II. Las reflexiones filosóficas sobre el Conocer</td>
+            <td>Inglés III. What we were, we share</td>
+            <td>Lengua y Comunicación III. Describir culturas, apropiarse de las palabras</td>
+          </tr>
+          <tr>
+            <td>12:20 a 1:10</td>
+            <td>Pensamiento Matemático III. Pensamiento algebraico e introducción a geometría plana</td>
+            <td>Acompañamiento Socioemocional</td>
+             <td>Pensamiento Matemático III. Pensamiento algebraico e introducción a geometría plana</td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>1:10 a 2:00</td>
+            <td>Pensamiento Matemático III. Pensamiento algebraico e introducción a geometría plana</td>
+            <td>Lengua y Comunicación III. Describir culturas, apropiarse de las palabras</td>
+             <td>Pensamiento Matemático III. Pensamiento algebraico e introducción a geometría plana</td>
+            <td></td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+            <h2>ASIGNATURAS</h2>
+      <table class="highlight">
+        <thead>
+          <tr>
+              <th>Maestro</th>
+              <th>ASIGNATURAS CURRICULARES</th>
+               <th>TEORICAS</th>
+              <th>PRACTICAS</th>
+              <th>TOTAL</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Ruth García Macedo </td>
+            <td>Ciencias Naturales, Experimentales y Tecnología III. Nuestro hogar. El sistema terrestre</td>
+            <td>2</td>
+             <td>2</td>
+            <td>4</td>
+          </tr>
+          <tr>
+           <td>Maciel Corona Hidalgo</td>
+            <td>Inglés III. What we were, we share</td>
+            <td>2</td>
+             <td>1</td>
+            <td>3</td>
+          </tr>
+          <tr>
+           <td>María Esther Mendoza Irra </td>
+            <td>Lengua y Comunicación III. Describir culturas, apropiarse de las palabras</td>
+            <td>3</td>
+             <td>0</td>
+            <td>3</td>
+          </tr>
+<tr>
+            <td>Lizbeth Lopez Torres</td>
+            <td>Acompañamiento Socioemocional</td>
+            <td>1</td>
+             <td>0</td>
+            <td>1</td>
+          </tr>
+          <tr>
+           <td>Juan Carlos Vera Sotelo</td>
+            <td> Pensamiento Filosófico y Humanidades II. Las reflexiones filosóficas sobre el Conocer</td>
+            <td>4</td>
+             <td>0</td>
+            <td>4</td>
+          </tr>
+          <tr>
+           <td>Gabriel Pérez Ortega</td>
+            <td>Pensamiento Matemático III. Pensamiento algebraico e introducción a geometría plana</td>
+            <td>4</td>
+             <td>0 </td>
+            <td>4</td>
+          </tr>
+        </tbody>
+      </table>
+            <h2>Carrera que cursas</h2>
+         <table class="highlight">
+        <thead>
+          <tr>
+              <th>Maestra</th>
+              <th>SUBMODULOS</th>
+              <th>TEORICAS</th>
+              <th>PRACTICAS</th>
+              <th>TOTAL</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>María Esther Guzmán González</td>
+            <td>Aplica metodologías ágiles para el desarrollo de software</td>
+            <td>4</td>
+             <td>4</td>
+            <td>8</td>
+          </tr>
+          <tr>
+           <td>María Esther Guzmán González</td>
+            <td>Emplea frameworks para el desarrollo de software</td>
+            <td>4</td>
+             <td>5</td>
+            <td>9</td>
+          </tr>
+          
+        </tbody>
+      </table>
+      <a href="prueba1.html" class="waves-effect waves-light btn color blue lighten-1"><i
+        class="material-icons right">keyboard_return</i>Regresa al menu</a>
+</body>
+</html>
