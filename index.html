@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProyectoP3</title>
+    <link rel="stylesheet" href="css/materialize.css">
+          <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+          <style>
+         body {
+            background-image:url("img/f.avif");
+            background-size:cover;
+            background-position:no-repeat;
+            background-attachment:fixed;
+            
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      color: #333333;
+       }
+    h1 {
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      font-weight: 700;
+      color: #70a2d1;
+      letter-spacing: -0.5px; }
+    h2 {
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', sans-serif;
+      font-weight: 600;
+      color: #4a5568;}  
+    </style>
+</head>
+<body>
+    <div class="nav-wrapper">
+    <nav>
+    <div class="nav-wrapper grey lighten-5">
+     <a href="#!" class="brand-logo" style="color: #2196F3;"><i class="material-icons"></i>Logo</a>
+      <ul class="right hide-on-med-and-down">
+    <li><a href=""><i class="material-icons" style="color: #2196F3;">search</i></a></li>
+    <li><a href="index.html"><i class="material-icons" style="color: #2196F3;">refresh</i></a></li>
+    <li><a href="#!"><i class="material-icons" style="color: #2196F3;">more_vert</i></a></li>
+</ul>
+    </div>
+  </nav>
+</div>
+<p></p>
+<p></p>
+<div class="card-panel white-text hoverable valign-wrapper"
+     style="width: 320px; height: 320px; margin: auto; background: rgba(255, 255, 255, 0.15); backdrop-filter: blur(12px); border-radius: 20px; border: 2px solid #ffffff; box-shadow: 0 0 20px rgba(255, 255, 255, 0.8), inset 0 0 15px rgba(255, 255, 255, 0.4);">
+
+  <form style="width: 100%;" onsubmit="iniciarSesion(event)">
+
+    <h5 class="center-align" style="margin-top: 0; margin-bottom: 20px;">
+      Iniciar Sesión
+    </h5>
+
+    <div style="margin-bottom: 15px;">
+      <input type="text" id="usuario"
+             placeholder="Nombre de usuario"
+             class="white-text" required
+             style="border-bottom: 1px solid #ffffff; box-shadow: none;">
+    </div>
+
+    <div style="margin-bottom: 25px;">
+      <input type="password" id="contrasena"
+             placeholder="Contraseña"
+             class="white-text" required
+             style="border-bottom: 1px solid #743e3e; box-shadow: none;">
+    </div>
+
+    <div class="center-align">
+      <button class="btn waves-effect waves-light white black-text"
+              type="submit"
+              style="border-radius: 20px; font-weight: bold;">
+        Entrar
+      </button>
+    </div>
+  </form>
+</div>
+</div>
+<script>
+function obtenerDatos() {
+    let usuario = document.getElementById("usuario").value;
+    let contrasena = document.getElementById("contrasena").value;
+
+    return { usuario, contrasena };
+}
+
+function validarUsuario() {
+    let datos = obtenerDatos();
+
+    return datos.usuario === "Estudiante Cecytem" &&
+           datos.contrasena === "12345678";
+}
+
+function iniciarSesion(event) {
+    event.preventDefault();
+
+    if (validarUsuario()) {
+      location.href = "proyecto3.html";
+    } else {
+        alert("Usuario inválido");
+    }
+}
+</script>
+</body>
+</html>
