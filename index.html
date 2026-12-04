@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="css/materialize.css">
           <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
           <style>
+            /*metemos una imagen de fondo ,y para que salga bien vimos un tutorial junto con el tipo de letra que usamos con sus espacios y el estilo del h1 con su letra igual*/
          body {
             background-image:url("img/f.avif");
             background-size:cover;
@@ -22,85 +23,81 @@
       font-family: Georgia, 'Times New Roman', Times, serif;
       font-weight: 700;
       color: #70a2d1;
-      letter-spacing: -0.5px; }
-    h2 {
-      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', sans-serif;
-      font-weight: 600;
-      color: #4a5568;}  
+      letter-spacing: -0.5px; }  
     </style>
 </head>
 <body>
-    <div class="nav-wrapper">
+    <div class="nav-wrapper"><!--abrimos una navbar -->
     <nav>
-    <div class="nav-wrapper grey lighten-5">
-     <a href="#!" class="brand-logo" style="color: #2196F3;"><i class="material-icons"></i>Logo</a>
-      <ul class="right hide-on-med-and-down">
-    <li><a href=""><i class="material-icons" style="color: #2196F3;">search</i></a></li>
-    <li><a href="index.html"><i class="material-icons" style="color: #2196F3;">refresh</i></a></li>
-    <li><a href="#!"><i class="material-icons" style="color: #2196F3;">more_vert</i></a></li>
-</ul>
-    </div>
-  </nav>
+    <div class="nav-wrapper grey lighten-5"><!--le damos color -->
+     <a href="#!" class="brand-logo" style="color: #2196F3;"><i class="material-icons"></i>Logo</a><!--le damos color al texto -->
+      <ul class="right hide-on-med-and-down"><!--abrimos la listra de iconos-->
+    <li><a href=""><i class="material-icons" style="color: #2196F3;">search</i></a></li><!--damos color al icono search -->
+    <li><a href="index.html"><i class="material-icons" style="color: #2196F3;">refresh</i></a></li><!--le damos color al icono refresh -->
+    <li><a href="#!"><i class="material-icons" style="color: #2196F3;">more_vert</i></a></li><!--le damos color al icono morevert -->
+</ul><!--cerramos la lista -->
+    </div><!--cerramos div -->
+  </nav><!--cerramos la nav bar -->
 </div>
-<p></p>
-<p></p>
+<p></p><!--nota -->
+<p></p><!--nota -->
 <div class="card-panel white-text hoverable valign-wrapper"
-     style="width: 320px; height: 320px; margin: auto; background: rgba(255, 255, 255, 0.15); backdrop-filter: blur(12px); border-radius: 20px; border: 2px solid #ffffff; box-shadow: 0 0 20px rgba(255, 255, 255, 0.8), inset 0 0 15px rgba(255, 255, 255, 0.4);">
+     style="width: 320px; height: 320px; margin: auto; background: rgba(255, 255, 255, 0.15); backdrop-filter: blur(12px); border-radius: 20px; border: 2px solid #ffffff; box-shadow: 0 0 20px rgba(255, 255, 255, 0.8), inset 0 0 15px rgba(255, 255, 255, 0.4);"><!--usamos una card y le ponemos un diseño transparente -->
 
-  <form style="width: 100%;" onsubmit="iniciarSesion(event)">
+  <form style="width: 100%;" onsubmit="iniciarSesion(event)"><!--usamos para ejecutar javascript -->
 
-    <h5 class="center-align" style="margin-top: 0; margin-bottom: 20px;">
+    <h5 class="center-align" style="margin-top: 0; margin-bottom: 20px;"><!--abrimos un titulo para la card -->
       Iniciar Sesión
-    </h5>
+    </h5><!--ceramos el titulo -->
 
-    <div style="margin-bottom: 15px;">
+    <div style="margin-bottom: 15px;"><!--abrimos el lugar para escribir el usuario-->
       <input type="text" id="usuario"
              placeholder="Nombre de usuario"
              class="white-text" required
-             style="border-bottom: 1px solid #ffffff; box-shadow: none;">
-    </div>
+             style="border-bottom: 1px solid #ffffff; box-shadow: none;"><!--agregamos el usuario  -->
+    </div><!--cerramos el lugar-->
 
-    <div style="margin-bottom: 25px;">
+    <div style="margin-bottom: 25px;"><!--abrimos donde se escribe la contrasena-->
       <input type="password" id="contrasena"
              placeholder="Contraseña"
              class="white-text" required
-             style="border-bottom: 1px solid #743e3e; box-shadow: none;">
-    </div>
+             style="border-bottom: 1px solid #743e3e; box-shadow: none;"><!--cerramos el lugar para escribir la contrasena-->
+    </div><!--cerramos el lugar de contrasena -->
 
-    <div class="center-align">
+    <div class="center-align"><!--abrimos el lugar de boton -->
       <button class="btn waves-effect waves-light white black-text"
               type="submit"
-              style="border-radius: 20px; font-weight: bold;">
+              style="border-radius: 20px; font-weight: bold;"><!--le damos el color de boton -->
         Entrar
-      </button>
-    </div>
-  </form>
+      </button><!--cerramos el boton -->
+    </div><!--cerramos el boton-->
+  </form><!--cerramos la card -->
 </div>
 </div>
-<script>
-function obtenerDatos() {
-    let usuario = document.getElementById("usuario").value;
-    let contrasena = document.getElementById("contrasena").value;
+<script><!--aqui ponemos nuestro javascript-->
+function obtenerDatos() {<!--una funcion para tener los datos -->
+    let usuario = document.getElementById("usuario").value;<!--valor para primer dato -->
+    let contrasena = document.getElementById("contrasena").value;<!--valor para el segundo dato -->
 
-    return { usuario, contrasena };
+    return { usuario, contrasena };<!--regresa los datos-->
 }
 
-function validarUsuario() {
-    let datos = obtenerDatos();
+function validarUsuario() {<!--esta nos sirve para validar los datos -->
+    let datos = obtenerDatos();<!--agregamos variable -->
 
-    return datos.usuario === "Estudiante Cecytem" &&
-           datos.contrasena === "12345678";
+    return datos.usuario === "Estudiante Cecytem" &&<!--nuestra usuario -->
+           datos.contrasena === "12345678";<!--nuestra contrasena -->
 }
 
-function iniciarSesion(event) {
-    event.preventDefault();
+function iniciarSesion(event) {<!--funcion para revisar en incio de sesion -->
+    event.preventDefault();<!--hace que no se recarge el formulario hasta revisar datos -->
 
-    if (validarUsuario()) {
-      location.href = "proyecto3.html";
-    } else {
-        alert("Usuario inválido");
+    if (validarUsuario()) {<!--llama a la funcion para revisar datos -->
+      location.href = "index.html";<!--si son correctos abre este html -->
+    } else {<!--si no -->
+        alert("Usuario inválido");<!--manda una alerta -->
     }
 }
-</script>
-</body>
-</html>
+</script><!--cerramos script-->
+</body><!--cerramos el body-->
+</html><!--terminamos el html->
