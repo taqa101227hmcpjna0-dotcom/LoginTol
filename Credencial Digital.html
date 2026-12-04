@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Credencial Digital</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <!-- abre style -->  <style>
+               body {
+            background-color: #9cf174; /*color del fondo*/
+            display: flex; /*para centrar*/
+            min-height: 100vh; /*para que no opaque todo el espacio*/
+            align-items: center; /*centrar*/
+            justify-content: center;/*poner enmedio*/
+            padding: 20px;/*coloca*/
+            background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsYxYYmAb1nl1gpOkTCqq0JgoKYXJHV41o3RAu8elaLg&s=10");/*imagen*/
+            background-size: cover;/**/
+            background-position: center;/*centro*/
+            background-attachment: fixed;/*arreglar para que baje la barr*/
+        }
+        .credencial {
+            background: white;/*color de la credencial*/
+            border-radius: 8px;/*borde*/
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);/*sombra*/
+            max-width: 350px;/*altura*/
+            width: 100%;/*altura*/
+            text-align: center;/*alineacion de texto*/
+            padding: 20px;/*ocupacion de pixeles*/
+        }
+        .credencial img {
+            width: 100px;/*ancho*/
+            height: 100px;/*alturs}a*/
+            border-radius: 50%;/*borde*/
+            object-fit: cover;/*posicion*/
+            margin-bottom: 15px;/*margen*/
+        }
+        .credencial h5 {
+            color: #1976D2; /*color de h5*/
+            margin-bottom: 5px;/*margen*/
+        }
+        .credencial .info { /*info*/
+            text-align: left;/*acomodar*/
+            margin: 10px 0;/*margen*/
+            padding: 8px 0;/*pintura*/
+            border-bottom: 1px solid #eee;/*color*/
+        }
+        .credencial .info:last-child {/*etiqueta*/
+            border-bottom: none;/*borde*/
+        }
+        .credencial .label {/*etiqueta*/
+            color: #757575;/*color*/
+            font-size: 0.85rem;/*tamaño*/
+        }
+        .credencial .value {/*credencial*/
+            font-weight: 500;/*altura*/
+            color: #212121;/*color*/
+        }
+
+    </style> <!--cierre de style  -->
+</head> <!--cierre de head  -->
+<body> <!--abre de body  -->
+    <div class="credencial"> <!--abre de dive  -->
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcSmkvEfqNPBG3Tvfd9u7Sb8TNoLfEc5mr42sfxU6Cnw&s=10" 
+             alt="Logo"><!-- imagen de usuario -->
+        
+        <h5>Metepec I</h5> <!--titulo con h5-->
+        
+        <div class="info"> <!-- Abre div de informacion -->
+            <div class="label">Estudiante:</div> <!--  div de nombre-->
+            <div class="value">Axel Uriel Ortega Alvarez</div><!-- divd de estudiante -->
+        </div>
+        
+        <div class="info"> <!--div de informacion  -->
+            <div class="label">Turno:</div> <!-- turno -->
+            <div class="value">Matutino</div><!--turno matutino  -->
+        </div>
+        
+        <div class="info"> <!-- div de numero de control -->
+            <div class="label">No. Control:</div> <!-- div de numero de control -->
+            <div class="value">25415082090679</div> <!-- div de numero de control -->
+        </div>
+    </div>
+
+    <a href="prueba1.html" class="waves-effect waves-light btn btn-regresar">
+        <i class="material-icons left">keyboard_return</i>Regresar</a><!--boton para regresar al menu de la pagina principal de color azul con el icono de una flecha  -->
+</body>
+</html>
