@@ -1,0 +1,94 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina principal</title> <!-- titulo de la pagina -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css"> <!--link de materialize  -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script><!--link de materialize  -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"><!--link de materialize  -->
+<!--Abre style  --><style> 
+  /*Empieza con los modificadores de boy*/
+         body {
+            background-size:cover;/*no quedara estirada*/
+            background-position:no-repeat; /*no repite espacios con imagenes*/
+            background-attachment:fixed;/*Baja conmigo */
+            
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px; /*Caracteristicas del texto dentro de body*/
+      line-height: 1.6; /*tamaño*/
+      color: #333333; /*color del texto*/
+       }
+    h1 {
+      font-family: Georgia, 'Times New Roman', Times, serif; /*tipo de letra de h1*/
+      font-weight: 700;
+      color: #9ccc65; /*color de h1*/
+      letter-spacing: -0.5px; } /*separacion de letra*/
+    h2 {
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', sans-serif;
+      font-weight: 600; /*tipo de letra y tamaño*/
+      color: #4a5568;}  /*color del h2*/
+    </style> <!--cierre de style  -->
+</head> <!--cierre de head  -->
+<body> <!-- Abre el body -->
+  <div class="navbar-fixed"> <!-- Barra de navegacion -->
+    <nav> <!-- Aqui abrimos la barra de navegacion -->
+    <div class="nav-wrapper green"> <!-- Escogemos el color -->
+      <a href="#!" class="brand-logo"><i class="material-icons">cloud</i>Logo</a> <!-- simbolos y titulo del lado izquierdo -->
+      <ul class="right hide-on-med-and-down"> <!-- lista de iconos -->
+        <li><a href="sass.html"><i class="material-icons">search</i></a></li> <!-- Abrimos barra de busqueda -->
+        <li><a href="Prueba1.html"><i class="material-icons">refresh</i></a></li><!-- reiniciar la pag y la hace mas grande -->
+        <li><a href="mobile.html"><i class="material-icons">more_vert</i></a></li><!-- Damos color al icono y al fondo  -->
+      </ul> <!-- cierre de lista -->
+    </div>
+  </nav><!-- cierre de barra de navegacion -->
+</div>
+
+
+    <h1>Bienvenido</h1> <!--titulo de bienvenida con titulo h1  -->
+
+    <div class="card-panel transparent Black-text z-depth-3" style="backdrop-filter: blur(10px); border-radius: 20px;"> <!-- Caracteristicas del panel con sus caracteristicas -->
+  <h5>Tus Horarios</h5> <!-- Titulo del panel  -->
+  <p>Entra aqui para verificar tus horas de clase y que dia te toca.</p><!-- Descripcion del panel de los horarios para que sepan que hacer -->
+  <a href="Horario.html" class="waves-effect waves-light btn color deep-purple accent-1"><i
+        class="material-icons right">school</i>Revisa tu Horario</a> <!--Es el boton de la pagina que cree del horario con un simbolo que mas se parece a un horario y el boton de color morado  -->
+</div>
+<div class="card-panel Black-text z-depth-3" style="background-color: rgba(255, 255, 255, 0.15); backdrop-filter: blur(10px);"> <!-- son las caracteristicas que lleva el panel -->
+  <h5>Boleta de calificaciones</h5><!-- es el titulo que se mostrara -->
+  <p>Entra para conocer tus logros academicos y todo tu trabajo.</p><!-- Es la descripcon del card para que sepan que es-->
+  <a href="calificaciones.html" class="waves-effect waves-light btn color deep-purple accent-1"><i
+        class="material-icons right">chrome_reader_mode</i>Revisa tus calificaciones</a> <!-- Es el boton que me lleva a la  pagina de calificaciones con el boton de color morado con el simbolo que representa las calificaciones -->
+</div>
+<div class="card-panel transparent Black-text z-depth-2 hoverable"> <!-- Es el div que crea el panel con las caracteristicas -->
+  <h5>Tu credencial digital</h5><!-- Es el titulo del panel representando la credencial  -->
+  <p>Si no tienes la credencial presencialmente usa esta de forma digital.</p> <!-- Es el texto que mostrara mi panel  -->
+  <a href="Credencial Digital.html" class="waves-effect waves-light btn color deep-purple accent-1"><i 
+        class="material-icons right">assignment_ind</i>Revisa el estado de tu credencial</a> <!-- Boton para ir la pagina de la credencial con el color morado y el icomno del assignment_ind para representar el id-->
+</div>
+
+</div>
+</body>  <!--Cierre del body-->
+ <footer class="page-footer color green "> <!-- es el pie de pagina -->
+          <div class="container">  <!-- nos dice que clase sera -->
+            <div class="row">
+              <div class="col l6 s12"> <!-- sus-caracteristicas -->
+                <h5 class="white-text">Pie de Pagina</h5> <!--Es el titulo de mi pagina web     -->  
+                 <p class="grey-text text-lighten-4">Por nuestra parte seria todo muchas gracias a continuación nuestras cuentas de github</p><!-- Texto normal que se muestra en el pie de pagina -->
+              </div>
+              <div class="col l4 offset-l2 s12"><!--formato de los links-->
+                <h5 class="white-text">Links</h5><!-- titulo h5 con los titulos -->
+                <ul><!-- lista desordenada -->
+                  <li><a class="grey-text text-lighten-3" href="https://github.com/taqa101227hmcpjna0-dotcom">github Angel Eduardo</a></li><!-- puse el link para el github de angel eduardo -->
+                  <li><a class="grey-text text-lighten-3" href="https://github.com/oeaa100510hmcrlxa5-stack">github Axel Uriel </a></li><!--  puse mi link axel uriel-->
+                  <li><a class="grey-text text-lighten-3">Telefono +52 722 374 4980</a></li> <!-- un numero inventado -->
+                </ul><!-- cierre de la lista desordenada -->
+              </div>
+            </div>
+          </div>
+          <div class="footer-copyright"> <!-- drrechos de autor  -->
+            <div class="container">
+            © 2026 Copyright Text <!-- año del copyright -->
+                    </div>
+          </div>
+        </footer> <!-- cierre del pie de pagina -->
+  </html> <!-- cierre de mi codigo -->
